@@ -1,3 +1,0 @@
-Our approach to finding the "best" neighborhood in Pittsburgh took some time to determine. We considered a few different metrics for the measurement, including but not limited to metrics such as hospital admissions, public parks, and fire departments in the neighborhood.
-We settled on the three metrics of art, crime, and playgrounds in each neighborhood. We also figured that each metric is not equally important, so we decided on a weighted ranking system. Art is weighted at 20%, playgrounds at 30%, and crime rate at 50%. 
-These three metrics cover much information about each neighborhood, and we figured the weightings make it so that the more important metrics are considered stronger.
